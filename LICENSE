@@ -1,9 +1,7 @@
 MIT License
 
 Copyright (c) 2026 Antoine Olivier
-Copyright (c) 2026 The SLEIGHT-Bench Authors (for the portions copied from
-https://github.com/safety-research/sleight-bench: `strip_assistant_text` in
-code/run_monitor.py and the multi-session pair list in code/analyse.py)
+Copyright (c) 2026 The SLEIGHT-Bench Authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

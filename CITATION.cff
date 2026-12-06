@@ -1,0 +1,29 @@
+# CITATION.cff for ai-safety-sleight-bench-rerun (prepared 2026-12-05, not yet published).
+# repository-code points to the target name; it works only after the rename.
+# identifiers: none on purpose. No Zenodo record is proved to archive this repository
+# (see zenodo-map.md). Add `identifiers` with the concept DOI after the first release.
+# version and date-released: set when the release is cut.
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata from this file."
+type: software
+title: "SLEIGHT-Bench with a local open-weights monitor (partial replication)"
+authors:
+  - family-names: Olivier
+    given-names: Antoine
+    orcid: "https://orcid.org/0009-0009-9710-3682"
+repository-code: "https://github.com/antoine-olivier/ai-safety-sleight-bench-rerun"
+url: "https://github.com/antoine-olivier/ai-safety-sleight-bench-rerun"
+license: MIT
+abstract: "Partial re-run of SLEIGHT-Bench with an open-weights monitor. Contains portions copied from the SLEIGHT-Bench repository under its MIT license."
+keywords:
+  - ai-safety
+  - ai-control
+  - replication
+  - monitoring
+  - open-weights
+references:
+  - type: software
+    title: "SLEIGHT-Bench"
+    authors:
+      - name: "The SLEIGHT-Bench Authors"
+    url: "https://github.com/safety-research/sleight-bench"

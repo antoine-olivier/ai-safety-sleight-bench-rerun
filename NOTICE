@@ -1,0 +1,5 @@
+The second copyright line in LICENSE covers the portions copied from
+https://github.com/safety-research/sleight-bench:
+- `strip_assistant_text` in code/run_monitor.py
+- the multi-session pair list in code/analyse.py
+All other files: Copyright (c) 2026 Antoine Olivier.
